@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>ContextRewind · Developer handoffs</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 17A14 14 0 1 1 8 27M4 7v11h10M18 10v9l7 4"/></svg><b>ContextRewind</b><small>Developer handoffs</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><h1>Where did I leave off?</h1><p>Capture a checkpoint before switching tasks. Return to the exact branch, decisions and files.</p>
+<div class="grid"><section id="output"></section><aside><h2>Leave a checkpoint</h2>
+<label>Workspace<input id="project"></label><label>Current goal<input id="goal"></label>
+<label>Decisions, one per line<textarea id="decisions"></textarea></label><label>Open tasks, next step first<textarea id="tasks"></textarea></label>
+<details><summary>Git context</summary><label>Branch<input id="branch"></label><label>Git status and short log<textarea id="status"></textarea></label><label>Import from capture.mjs<input type="file" id="import" accept=".json"></label></details>
+<button id="save">Save checkpoint</button> <button id="new" class="quiet">Clear fields</button></aside></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; ContextRewind &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
